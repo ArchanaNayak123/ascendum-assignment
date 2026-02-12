@@ -1,0 +1,25 @@
+{
+    "name": "playwright-test-project",
+    "version": "1.0.0",
+    "description": "Basic Playwright test automation setup",
+    "type": "module",
+    "main": "index.js",
+    "scripts": {
+        "test": "npx playwright test",
+        "test:headed": "npx playwright test --headed",
+        "test:debug": "npx playwright test --debug",
+        "test:ui": "npx playwright test --ui",
+        "test:report": "npx playwright show-report",
+        "test:codegen": "npx playwright codegen"
+    },
+    "keywords": [
+        "playwright",
+        "testing",
+        "automation"
+    ],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@playwright/test": "^1.48.0"
+    }
+}
